@@ -1,0 +1,13 @@
+.git
+.github
+.gitignore
+.env
+__pycache__
+*.pyc
+.pytest_cache
+tests
+dist
+build
+*.egg-info
+.venv
+venv
