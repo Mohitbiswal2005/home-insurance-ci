@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "insurance"
+version = "0.1.0"
+description = "Home insurance registration and policy services"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi",
+    "flask",
+    "pydantic",
+    "pymysql",
+    "python-dotenv",
+    "sqlalchemy",
+    "uvicorn",
+]
+
+[tool.setuptools.packages.find]
+include = ["insurance*"]
+
+[tool.ruff]
+line-length = 88
+exclude = ["build", "dist"]
+
+[tool.ruff.lint]
+ignore = ["TRY004"]
